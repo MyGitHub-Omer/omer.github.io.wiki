@@ -20,6 +20,6 @@ Browse through my GitHub repository to find a variety of projects related to lan
 I welcome contributions from fellow language enthusiasts and developers. Whether it's suggesting study resources, correcting grammar in my projects, or collaborating on coding exercises, your input is valuable. Feel free to fork my repository, make your changes, and submit a pull request.
 
 **Contact Me:**
-Have questions, suggestions, or collaboration ideas? Reach out to me via email at omer50official@gmail.com or by phone at +249910050841. I look forward to connecting with you!
+Have questions, suggestions, or collaboration ideas? Reach out to me via email at mailbox@gmail.com or by phone at +249910000000. I look forward to connecting with you!
 
 **Thank you for visiting my GitHub page. Let's learn and grow together!**
