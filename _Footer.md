@@ -1,8 +1,8 @@
 **Footer:**
 
 **Connect with Me:**
-- **Email:** omer50official@gmail.com
-- **Phone:** +249910050841
+- **Email:** mailbox@gmail.com
+- **Phone:** +249910000000
 
 **Follow Me:**
 Stay updated on my latest projects and language learning journey by following me on GitHub. 
